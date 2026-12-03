@@ -8,5 +8,6 @@ public interface DetalleVentaRepositoryPort {
 
     DetalleVenta saveDetalle(DetalleVenta detalleVenta);
     List<DetalleVenta> findByVenta(Long idVenta);
+    DetalleVenta getDetalleVentaById(Long id);
 
 }

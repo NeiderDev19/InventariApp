@@ -34,6 +34,12 @@ public class DetalleVentaJpaAdapter implements DetalleVentaRepositoryPort {
         return mapper.toListDomain(detalles);
     }
 
+    @Override
+    public DetalleVenta getDetalleVentaById(Long id) {
+        DetalleVentaEntity entity = detalleVentaJpaRepository.findById(id).orElseThrow(() -> new RuntimeException("Detalle de venta no encontrado"));
+        return mapper.entityToDomain(entity);   
+    }
+
 
 
 }

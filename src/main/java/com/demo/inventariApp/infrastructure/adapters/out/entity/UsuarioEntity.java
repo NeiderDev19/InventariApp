@@ -3,6 +3,7 @@ package com.demo.inventariApp.infrastructure.adapters.out.entity;
 import java.time.LocalDateTime;
 
 import com.demo.inventariApp.domain.model.Rol;
+import com.fasterxml.jackson.annotation.JsonIgnore;
 
 import jakarta.annotation.Nullable;
 import jakarta.persistence.Column;
@@ -38,6 +39,7 @@ public class UsuarioEntity {
     @Column(nullable = false, unique = true)
     private String correo;
     @Column(nullable = false)
+    @JsonIgnore 
     private String password;
     @Column(nullable = false)
     private boolean activo;
